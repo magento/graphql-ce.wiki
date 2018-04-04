@@ -1,0 +1,15 @@
+# Assumptions
+
+1. Builds on `2.3-develop` branch are green at any given time 
+
+## Technical requirements to features
+
+1. All implemented features MUST follow:
+   * [Magento Definition of Done](http://devdocs.magento.com/guides/v2.2/contributor-guide/contributing_dod.html)
+   * [Technical guidelines](http://devdocs.magento.com/guides/v2.2/coding-standards/technical-guidelines.html)
+   * [Magento 2 web API technical vision](http://devdocs.magento.com/guides/v2.2/coding-standards/technical-vision/webapi.html)
+1. All builds for the PR MUST be green
+   * Travis CI - visible for the community
+   * Internal Magento builds  - results provided by the Magento team, if there are any issues
+1. GraphQL implementation must not require changes to non-GraphQL modules, except for addition of missing extension points
+1. GraphQL should be fully modular and Magento should function properly with or without it
