@@ -30,7 +30,7 @@ Feel free to add an issue to [the list of issues](https://github.com/magento/gra
 * `requires-ee-changes` - requires changes in Magento EE being merged together with the CE fix. Example: update of `composer.json` in CE requires same changes being applied to `composer.json` in Magento EE
 * `requires-b2b-changes` - requires changes in Magento B2B being merged together with the CE fix. Example: update of `composer.json` in CE requires same changes being applied to `composer.json` in Magento B2B
 
-# Repository
+# Git Repository
 
 There are the following branches in the repository:
 * [2.3-develop](https://github.com/magento/graphql-ce/tree/2.3-develop) - target branch for all contributions
@@ -41,6 +41,10 @@ You can set up Magento locally, use docker or virtual machine. For those who are
 
 # Contact Information
 
-**Status meeting**: TBD
+**Status meetings**: TBD
 
 **Slack channel**: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS). Send an email to engcom@magento.com to join
+
+# Documentation
+
+All completed GraphQL features are documented on the [dev docs](http://devdocs.magento.com/guides/v2.3/graphql/index.html)
