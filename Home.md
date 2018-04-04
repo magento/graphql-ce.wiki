@@ -2,7 +2,7 @@ This is a project to enhance GraphQL support in Magento 2.
 
 # Approach to Implementation
 
-See [Approach to Implementation](Approach-to-Implementation.md) for the requirements and restrictions of the implementation process.
+See [Approach to Implementation](Approach-to-Implementation) for the requirements and restrictions of the implementation process.
 
 # Issues Board
 
