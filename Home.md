@@ -1,5 +1,13 @@
 This is a project to enhance GraphQL support in Magento 2.
 
+To join the project, attend a regular meeting or join [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) slack channel.
+
+# Contact Information
+
+**Status meetings**: TBD
+
+**Slack channel**: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS). Send an email to engcom@magento.com to join
+
 # Approach to Implementation
 
 See [Approach to Implementation](Approach-to-Implementation) for the requirements and restrictions of the implementation process.
@@ -38,12 +46,6 @@ There are the following branches in the repository:
 # Development Environment
 
 You can set up Magento locally, use docker or virtual machine. For those who are just starting, take a look at [vagrant box for Magento 2 developers](https://github.com/paliarush/magento2-vagrant-for-developers)
-
-# Contact Information
-
-**Status meetings**: TBD
-
-**Slack channel**: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS). Send an email to engcom@magento.com to join
 
 # Documentation
 
