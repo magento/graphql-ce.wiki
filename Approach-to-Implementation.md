@@ -2,7 +2,11 @@
 
 1. Builds on `2.3-develop` branch are green at any given time 
 
-## Technical requirements to features
+# Branching
+
+1. Create branches in *current repository* and make pull requests from these branches. Do not use forks. This will simplify collaboration on the same features between independent contributors and Magento team members
+
+# Technical requirements to features
 
 1. All implemented features MUST follow:
    * [Magento Definition of Done](http://devdocs.magento.com/guides/v2.2/contributor-guide/contributing_dod.html)
