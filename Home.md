@@ -1,0 +1,46 @@
+This is a project to enhance GraphQL support in Magento 2.
+
+# Approach to Implementation
+
+See [Approach to Implementation](Approach-to-Implementation.md) for the requirements and restrictions of the implementation process.
+
+# Issues Board
+
+See [Issues Board](https://app.zenhub.com/workspace/o/magento/graphql-ce/boards?repos=128075669) on ZenHub for the list of issues.
+
+Pipelines:
+* **New Issues** - newly created items, which have not been discussed yet
+* **Icebox** - candidates for backlog items. Do not take items from this pipeline
+* **Investigation** - being investigated by someone to clarify requirements or implementation details
+* **Backlog** - ready for development
+* **In Progress** - in progress by someone
+* **Review/QA** - in review or QA by Magento team
+* **Merging in Progress** - the PR is in being processed by Magento team to be merged to target branch. ❕ The pipeline may also contain items that wait for a related PR in another repository (can be an internal repository and so not visible for community)
+* **Closed** - closed issues
+
+Feel free to add an issue to [the list of issues](https://github.com/magento/graphql-ce/issues) if you know of any. These will be reviewed by the core team to confirm before being taken to work.
+
+## Labels
+
+* `backward-incompatible` - the fix/implementation might be backward incompatible. Must be resolved before Magento 2.3 release
+* `blocker` - the issue blocks resolution of other issue(s). For example, the issue causes a fatal error, which terminates execution of the application and so blocks validation/fixing of other scenarios
+* `investigation-needed` - an investigation is needed. A clear solution is not known yet, the issue can't be taken into development
+* `additional-coverage` - issues which focus on coverage of some functionality with GraphQL API
+* `framework-changes` - issues which assume modifications to the GraphQL framework
+* `requires-ee-changes` - requires changes in Magento EE being merged together with the CE fix. Example: update of `composer.json` in CE requires same changes being applied to `composer.json` in Magento EE
+* `requires-b2b-changes` - requires changes in Magento B2B being merged together with the CE fix. Example: update of `composer.json` in CE requires same changes being applied to `composer.json` in Magento B2B
+
+# Repository
+
+There are the following branches in the repository:
+* [2.3-develop](https://github.com/magento/graphql-ce/tree/2.3-develop) - target branch for all contributions
+
+# Development Environment
+
+You can set up Magento locally, use docker or virtual machine. For those who are just starting, take a look at [vagrant box for Magento 2 developers](https://github.com/paliarush/magento2-vagrant-for-developers)
+
+# Contact Information
+
+**Status meeting**: TBD
+
+**Slack channel**: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS). Send an email to engcom@magento.com to join
