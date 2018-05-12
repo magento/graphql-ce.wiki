@@ -51,6 +51,10 @@ You can set up Magento locally, use docker or virtual machine. For those who are
 
 All completed GraphQL features are documented on the [dev docs](http://devdocs.magento.com/guides/v2.3/graphql/index.html)
 
+# Useful links
+* [Optimizing storefronts with GraphQL in Magento 2](https://community.magento.com/t5/Magento-DevBlog/Optimizing-storefronts-with-GraphQL-in-Magento-2/ba-p/94196)
+* [Magento Web API Technical Vision](https://devdocs.magento.com/guides/v2.3/coding-standards/technical-vision/webapi.html)
+
 # Meeting links
 
 [Magento EngCom Hangout](https://www.youtube.com/watch?v=Ld5FzU0U6M0)
