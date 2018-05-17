@@ -29,7 +29,7 @@ Persistence layer provides flexible and performant data retrieval and a persiste
 ## Coverage Track
 ### [Checkout Coverage](https://github.com/magento/graphql-ce/issues/1)
 Provides an ability for a developer to create a checkout experience that is completely GraphQL-based. This includes cart manipulations and retrieval, as well as working with payment and shipping methods. 
-### My Account
+### [My Account](https://github.com/magento/graphql-ce/issues/35)
 GraphQL needs to provide sufficient information for a developer to build out the storefront My Account experience for a shopper. This includes being able to fetch, for the logged in customer, My Orders, wishlists, stored payment methods, gift cards, rewards balance, gift registries, product reviews, etc. 
 ### [Catalog product coverage](https://github.com/magento/graphql-ce/issues/29)
 This work is intended to improve the coverage of the products query for GraphQL and will be a mixture of bugs and new enhancements. More details in the link above. 
