@@ -43,5 +43,5 @@ Applying extensibility principles from GraphQL and applying them to the rest of 
 ### [Framework Improvements](https://github.com/magento/graphql-ce/issues/30)
 There are several improvements we can make to the framework, including partial automation of docs and extensibility of tests
 ## Security
-### Query Complexity Limiting
+### [Query Complexity Limiting](https://github.com/magento/graphql-ce/issues/28)
 Implementing a query complexity limitation so that attackers cannot cause harm by issuing extremely complex queries against the servers 
