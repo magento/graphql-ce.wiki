@@ -42,3 +42,6 @@ This will add an ability for GraphQL to return rendered CMS content from the ori
 Applying extensibility principles from GraphQL and applying them to the rest of the Magento platform
 ### [Framework Improvements](https://github.com/magento/graphql-ce/issues/30)
 There are several improvements we can make to the framework, including partial automation of docs and extensibility of tests
+## Security
+### Query Complexity Limiting
+Implementing a query complexity limitation so that attackers cannot cause harm by issuing extremely complex queries against the servers 
