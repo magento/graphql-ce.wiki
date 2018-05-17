@@ -1,6 +1,24 @@
-This is a project to enhance GraphQL support in Magento 2.
+# Overview
+
+Welcome to the Magento 2 GraphQL Community Project! 
+
+For the last few months, the internal team has been hard at work on the initial implementation for GraphQL in Magento. GraphQL is a flexible and performant API for building custom front-end experiences, including headless storefronts and PWAs. To learn more about GraphQL, please visit [graphql.org](https://graphql.org/). To get a head start on the GraphQL implementation in Magento, our DevDocs are [here](https://devdocs.magento.com/guides/v2.3/graphql).
 
 To join the project, attend a regular meeting or join [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) slack channel.
+
+# Current Status
+We have reached a milestone where we are looking to accelerate development of GraphQL capabilities through Community collaboration. Roughly speaking, the current status is the following: 
+
+### Completed items: 
+* Products 
+* Categories
+* Customer
+* URL resolution for products, categories, CMS pages
+
+### Future items: 
+* Mutations to support checkout, payments
+* Storefront GraphQL API for checkout, orders, my account
+* Improvements in GraphQL framework
 
 # Contact Information
 
