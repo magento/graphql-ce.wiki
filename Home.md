@@ -25,7 +25,7 @@ Roughly speaking, our status is the following:
 
 # Contact Information
 
-**Status meetings**: TBD
+**Status meetings**: Every Thursday at 15:00 UTC, https://magento.zoom.us/j/760857552
 
 **Slack channel**: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS). Send an email to engcom@magento.com to join
 
