@@ -1,6 +1,6 @@
 * [ZenHub board](https://app.zenhub.com/workspace/o/magento/graphql-ce/boards?repos=128075669) (requires registration)
 * Weekly calls:
-   * TBD
-   * Zoom link - TBD
+   * Thursday, 15:00 UTC
+   * Zoom link - https://magento.zoom.us/j/760857552
    * Recordings - TBD
 * Slack: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) To join, send request to engcom@magento.com
