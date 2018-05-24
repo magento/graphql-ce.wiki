@@ -21,10 +21,12 @@ This query can be used for resolving arbitrary URLs to their canonical versions,
 
 # Phase 2 - In Progress
 In this phase we are looking to accelerate development of GraphQL capabilities through Community collaboration. We've broken down our backlog into several tracks. 
+## [VISUAL MAP](https://www.mindmeister.com/1094880388?t=a5LVAQ71Vq)
+![visual mind map](https://i.imgur.com/Xwfp1hF.png)
 ## Performance Track
 ### [GraphQL Caching](https://github.com/magento/graphql-ce/issues/5)
 Implement caching in GraphQL with the goal of increasing overall round-trip request-response performance, and considering both server-side and client-side (mainly for 3rd party tools) aspects. 
-### Persistence Layer
+### [Persistence Layer](https://github.com/magento/graphql-ce/issues/68)
 Persistence layer provides flexible and performant data retrieval and a persistence-agnostic way to declare and store entities. 
 ## Coverage Track
 ### [Checkout Coverage](https://github.com/magento/graphql-ce/issues/1)
@@ -38,10 +40,12 @@ This work is intended to improve the capabilities of the Category query by addin
 ### [CMS coverage](https://github.com/magento/graphql-ce/issues/34)
 This will add an ability for GraphQL to return rendered CMS content from the original Magento CMS as well as Pagebuilder. 
 ## Framework Track
-### Extensibility
+### [Extensibility](https://github.com/magento/graphql-ce/issues/36)
 Making it easy and convenient to extend the GraphQL framework and customize it for the needs of extension developers and solution integrators (SIs).
 ### [Framework Improvements](https://github.com/magento/graphql-ce/issues/30)
 There are several improvements we can make to the framework, including partial automation of docs and extensibility of tests
+### [Mutations](https://github.com/magento/graphql-ce/issues/73)
+Implementing the ability to create/update/remove data for entities via GraphQL
 ## Security
 ### [Query Complexity Limiting](https://github.com/magento/graphql-ce/issues/28)
 Implementing a query complexity limitation so that attackers cannot cause harm by issuing extremely complex queries against the servers 
