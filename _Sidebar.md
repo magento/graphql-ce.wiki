@@ -2,5 +2,5 @@
 * Weekly calls:
    * Thursday, 15:00 UTC
    * Zoom link - https://magento.zoom.us/j/760857552
-   * Recordings - TBD
+   * Recordings - https://goo.gl/5Q7QAw
 * Slack: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) To join, send request to engcom@magento.com
