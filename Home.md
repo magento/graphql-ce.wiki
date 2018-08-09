@@ -21,7 +21,6 @@ Roughly speaking, our status is the following:
 ### Future items: 
 * Mutations to support checkout, payments, shipping, My Account, etc
 * Increased coverage for entities like products and categories
-* Increased coverage for experiences like Checkout and My Account
 * Improvements in GraphQL framework
 * Performance related improvements
 
