@@ -3,5 +3,5 @@
    * Thursday, 15:00 UTC
    * Zoom link - https://magento.zoom.us/j/760857552
    * Recordings - https://goo.gl/5Q7QAw
-* Slack: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) To join, send request to engcom@magento.com
+* Slack: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) (Use http://tinyurl.com/engcom-slack to register)
 * [Visual Roadmap](https://www.mindmeister.com/1094880388?t=a5LVAQ71Vq)
