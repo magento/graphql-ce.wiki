@@ -28,7 +28,7 @@ Roughly speaking, our status is the following:
 
 **Status meetings**: Every Thursday at 15:00 UTC, https://magento.zoom.us/j/760857552
 
-**Slack channel**: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS). Send an email to engcom@magento.com to join
+**Slack channel**: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS). (Use http://tinyurl.com/engcom-slack to register)
 
 # Approach to Implementation
 
