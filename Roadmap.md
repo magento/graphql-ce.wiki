@@ -23,6 +23,17 @@ This query can be used for resolving arbitrary URLs to their canonical versions,
 In this phase we are looking to accelerate development of GraphQL capabilities through Community collaboration. We've broken down our backlog into several tracks. 
 ## [VISUAL MAP](https://www.mindmeister.com/1094880388?t=a5LVAQ71Vq)
 ![visual mind map](https://i.imgur.com/Xwfp1hF.png)
+
+## Completed
+- Support for mutations
+- Create empty Cart
+- Add products to Cart
+- Apply/remove coupon to/from Cart
+- Edit Customer information, including Newsletter subscription
+- Get Store config data
+- Support for CMS pages and blocks
+- Generate/Revoke customer token
+
 ## Performance Track
 ### [GraphQL Caching](https://github.com/magento/graphql-ce/issues/5)
 Implement caching in GraphQL with the goal of increasing overall round-trip request-response performance, and considering both server-side and client-side (mainly for 3rd party tools) aspects. 
