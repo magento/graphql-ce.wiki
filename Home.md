@@ -16,6 +16,8 @@ Roughly speaking, our status is the following:
 * Products 
 * Categories
 * Customer
+* Support for mutations
+* Adding products to Cart
 * URL resolution for products, categories, CMS pages
 
 ### Future items: 
