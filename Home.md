@@ -36,7 +36,7 @@ Roughly speaking, our status is the following:
 
 # Contact Information
 
-**Status meetings**: Every Thursday at 15:00 UTC, https://magento.zoom.us/j/760857552
+**Status meetings**: Every Thursday at 15:00 UTC, https://bluejeans.com/180764326
 
 **Slack channel**: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS). (Use http://tinyurl.com/engcom-slack to register)
 
