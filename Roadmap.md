@@ -27,12 +27,14 @@ In this phase we are looking to accelerate development of GraphQL capabilities t
 ## Completed
 - Support for mutations
 - Create empty Cart
-- Add products to Cart
+- Add simple products to Cart
+- Set shipping method on Cart
 - Apply/remove coupon to/from Cart
 - Edit Customer information, including Newsletter subscription
 - Get Store config data
 - Support for CMS pages and blocks
 - Generate/Revoke customer token
+
 
 ## Performance Track
 ### [GraphQL Caching](https://github.com/magento/graphql-ce/issues/5)
