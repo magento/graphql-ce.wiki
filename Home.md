@@ -17,11 +17,19 @@ Roughly speaking, our status is the following:
 * Categories
 * Customer
 * Support for mutations
-* Adding products to Cart
 * URL resolution for products, categories, CMS pages
+* Support for mutations
+* Create empty Cart
+* Add simple products to Cart
+* Apply/remove coupon to/from Cart
+* Set shipping method on Cart
+* Edit Customer information, including Newsletter subscription
+* Get Store config data
+* Support for CMS pages and blocks
+* Generate/Revoke customer token
 
 ### Future items: 
-* Mutations to support checkout, payments, shipping, My Account, etc
+* Support for checkout, payments, shipping, My Account, etc
 * Increased coverage for entities like products and categories
 * Improvements in GraphQL framework
 * Performance related improvements
