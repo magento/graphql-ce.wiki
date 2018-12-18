@@ -92,12 +92,18 @@ mutation {
     }
   ) {
     cart {
-      addresses {
+      addresses {       
         postcode
         address_type
-      }
-      selected_shipping_method 
-      available_shipping_methods
+        selected_shipping_method {
+          code
+          label
+        } 
+        available_shipping_methods {
+          code
+          label
+        }
+      }      
     }
   }
 }
@@ -105,4 +111,37 @@ mutation {
 
 Response:
 ```
+{
+  "data": {
+    "setShippingAddressesOnCart": {
+      "cart": {
+        "addresses": [
+          {
+            "postcode": "887766",
+            "address_type": "SHIPPING",
+            "selected_shipping_method": {
+              "code": null,
+              "label": null
+            },
+            "available_shipping_methods": null
+          },
+          {
+            "postcode": null,
+            "address_type": "BILLING",
+            "selected_shipping_method": {
+              "code": null,
+              "label": null
+            },
+            "available_shipping_methods": [
+             {
+               "code": 'free',
+               "label": 'Free Shipping'
+             }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
 ```
