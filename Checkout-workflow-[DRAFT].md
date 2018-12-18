@@ -66,7 +66,7 @@ Response:
 }
 ```
 
-3. Set Shipping Address
+3) Set Shipping Address
 Request:
 ```
 mutation {
@@ -123,11 +123,78 @@ Response:
               "code": null,
               "label": null
             },
-            "available_shipping_methods": null
+            "available_shipping_methods": [
+             {
+               "code": 'free',
+               "label": 'Free Shipping'
+             }
+            ]            
           },
           {
             "postcode": null,
             "address_type": "BILLING",
+            "selected_shipping_method": {
+              "code": null,
+              "label": null
+            },
+            "available_shipping_methods": null            
+          }
+        ]
+      }
+    }
+  }
+}
+```
+
+4) Set Billing Address
+Request:
+```
+mutation {
+  setBillingAddressOnCart (
+    input: {
+      cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
+      address: {
+            firstname: "test firstname"
+            lastname: "test lastname"
+            company: "test company"
+            street: ["test street 1", "test street 2"]
+            city: "test city"
+            region: "test region"
+            postcode: "887766"
+            country_code: "US"
+            telephone: "88776655"
+            save_in_address_book: false
+      }
+    }
+  ) {
+    cart {
+      addresses {       
+        postcode
+        address_type
+        selected_shipping_method {
+          code
+          label
+        } 
+        available_shipping_methods {
+          code
+          label
+        }
+      }      
+    }
+  }
+}
+```
+
+Response:
+```
+{
+  "data": {
+    "setShippingAddressesOnCart": {
+      "cart": {
+        "addresses": [
+          {
+            "postcode": "887766",
+            "address_type": "SHIPPING",
             "selected_shipping_method": {
               "code": null,
               "label": null
@@ -137,7 +204,16 @@ Response:
                "code": 'free',
                "label": 'Free Shipping'
              }
-            ]
+            ]            
+          },
+          {
+            "postcode": 887766,
+            "address_type": "BILLING",
+            "selected_shipping_method": {
+              "code": null,
+              "label": null
+            },
+            "available_shipping_methods": null
           }
         ]
       }
