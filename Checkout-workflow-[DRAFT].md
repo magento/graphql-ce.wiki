@@ -215,7 +215,7 @@ Response:
 ```
 {
   "data": {
-    "setShippingAddressesOnCart": {
+    "setBillingAddressOnCart": {
       "cart": {
         "addresses": [
           {
@@ -306,7 +306,7 @@ Response:
 ```
 {
   "data": {
-    "setShippingAddressesOnCart": {
+    "setShippingMethodOnCart": {
       "cart": {
         "addresses": [
           {
@@ -352,7 +352,7 @@ Response:
 Request:
 ```
 mutation {
-  setShippingMethodOnCart (
+  setPaymentMethodOnCart (
     input: {
       cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
       payment_method: {
@@ -381,7 +381,7 @@ Response:
 ```
 {
   "data": {
-    "setShippingAddressesOnCart": {
+    "setPaymentMethodOnCart": {
       "cart": {
         "addresses": [
           {
