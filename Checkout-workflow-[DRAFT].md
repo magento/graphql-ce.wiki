@@ -72,7 +72,7 @@ Request:
 mutation {
   setShippingAddressesOnCart(
     input: {
-      cart_id: "$maskedQuoteId"
+      cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
       shipping_addresses: [
         {
           address: {
@@ -93,14 +93,11 @@ mutation {
   ) {
     cart {
       addresses {
-        firstname
-        lastname
-        company
-        street
-        city
         postcode
-        telephone
+        address_type
       }
+      selected_shipping_method 
+      available_shipping_methods
     }
   }
 }
