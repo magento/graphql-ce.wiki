@@ -273,11 +273,15 @@ mutation {
   setShippingMethodOnCart (
     input: {
       cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
-      cart_address_id: 25 (???)
-      shipping_method (s ???): {
-        carrier_code: ups
-        method_code: GND
-      }
+      adresses: [
+        {
+          cart_address_id: 25 (???)
+          shipping_method (s ???): {
+            carrier_code: ups
+            method_code: GND
+          }
+        }
+      ]      
     }
   ) {
     cart {
