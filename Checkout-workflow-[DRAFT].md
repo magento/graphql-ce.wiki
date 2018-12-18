@@ -1,0 +1,111 @@
+1) Create empty cart
+Request:
+```
+mutation {
+  createEmptyCart
+}
+```
+
+Response:
+```
+{
+  "data": {
+    "createEmptyCart": "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
+  }
+}
+```
+
+2) Add Product to Cart
+```
+mutation {
+  addSimpleProductsToCart(
+    input: {
+      cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX", 
+      cartItems: [
+        {
+          data: {
+            sku: "Simple-1", 
+            qty: 2
+          }          
+        }
+      ]
+    }
+  ) {
+    
+    cart {
+      items {
+        id
+        qty        
+        product {
+          sku          
+        }
+      }
+    }    
+  }
+}
+```
+
+Response:
+```
+{
+  "data": {
+    "addSimpleProductsToCart": {
+      "cart": {
+        "items": [
+          {
+            "id": "1",
+            "qty": 2,
+            "product": {
+              "sku": "Simple-1"
+            }
+          }
+        ]
+      }
+    }
+  }
+}
+```
+
+3. Set Shipping Address
+Request:
+```
+mutation {
+  setShippingAddressesOnCart(
+    input: {
+      cart_id: "$maskedQuoteId"
+      shipping_addresses: [
+        {
+          address: {
+            firstname: "test firstname"
+            lastname: "test lastname"
+            company: "test company"
+            street: ["test street 1", "test street 2"]
+            city: "test city"
+            region: "test region"
+            postcode: "887766"
+            country_code: "US"
+            telephone: "88776655"
+            save_in_address_book: false
+          }
+        }
+      ]
+    }
+  ) {
+    cart {
+      addresses {
+        firstname
+        lastname
+        company
+        street
+        city
+        postcode
+        telephone
+      }
+    }
+  }
+}
+```
+
+Response:
+```
+```
