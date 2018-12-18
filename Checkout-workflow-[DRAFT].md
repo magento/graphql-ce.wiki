@@ -96,12 +96,16 @@ mutation {
         postcode
         address_type
         selected_shipping_method {
-          code
-          label
+          carrier_code
+          method_code
+          carrier_title
+          method_title
         } 
         available_shipping_methods {
-          code
-          label
+          carrier_code
+          method_code
+          carrier_title
+          method_title
         }
       }      
     }
@@ -120,22 +124,40 @@ Response:
             "postcode": "887766",
             "address_type": "SHIPPING",
             "selected_shipping_method": {
-              "code": null,
-              "label": null
+              "carrier_code": null
+              "method_code": null
+              "carrier_title": null
+              "method_title": null
             },
             "available_shipping_methods": [
              {
-               "code": 'free',
-               "label": 'Free Shipping'
+               "carrier_code": 'freeshipping'
+               "method_code": 'freeshipping'
+               "carrier_title": 'Free Shipping'
+               "method_title": 'Free Shipping'
+             },
+             {
+               "carrier_code": 'ups'
+               "method_code": 'GND'
+               "carrier_title": 'United Parcel Service'
+               "method_title": 'Ground'
+             },
+             {
+               "carrier_code": 'ups'
+               "method_code": '1DP'
+               "carrier_title": 'Next Day Air'
+               "method_title": 'Next Day Air Saver'
              }
-            ]            
+            ]
           },
           {
             "postcode": null,
             "address_type": "BILLING",
             "selected_shipping_method": {
-              "code": null,
-              "label": null
+              "carrier_code": null,
+              "method_code": null
+              "carrier_title": null
+              "method_title": null
             },
             "available_shipping_methods": null            
           }
@@ -172,12 +194,16 @@ mutation {
         postcode
         address_type
         selected_shipping_method {
-          code
-          label
-        } 
+          carrier_code
+          method_code
+          carrier_title
+          method_title
+        }
         available_shipping_methods {
-          code
-          label
+          carrier_code
+          method_code
+          carrier_title
+          method_title
         }
       }      
     }
@@ -196,27 +222,218 @@ Response:
             "postcode": "887766",
             "address_type": "SHIPPING",
             "selected_shipping_method": {
-              "code": null,
-              "label": null
+              "carrier_code": null
+              "method_code": null
+              "carrier_title": null
+              "method_title": null
             },
             "available_shipping_methods": [
              {
-               "code": 'free',
-               "label": 'Free Shipping'
+               "carrier_code": 'freeshipping'
+               "method_code": 'freeshipping'
+               "carrier_title": 'Free Shipping'
+               "method_title": 'Free Shipping'
+             },
+             {
+               "carrier_code": 'ups'
+               "method_code": 'GND'
+               "carrier_title": 'United Parcel Service'
+               "method_title": 'Ground'
+             },
+             {
+               "carrier_code": 'ups'
+               "method_code": '1DP'
+               "carrier_title": 'Next Day Air'
+               "method_title": 'Next Day Air Saver'
              }
-            ]            
+            ]
           },
           {
             "postcode": 887766,
             "address_type": "BILLING",
             "selected_shipping_method": {
-              "code": null,
-              "label": null
+              "carrier_code": null,
+              "method_code": null
+              "carrier_title": null
+              "method_title": null
             },
             "available_shipping_methods": null
           }
         ]
       }
+    }
+  }
+}
+```
+
+5) Set Shipping Method
+Request:
+```
+mutation {
+  setShippingMethodOnCart (
+    input: {
+      cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
+      cart_address_id: 25 (???)
+      shipping_method (s ???): {
+        carrier_code: ups
+        method_code: GND
+      }
+    }
+  ) {
+    cart {
+      addresses {
+        postcode
+        address_type
+        selected_shipping_method {
+          carrier_code
+          method_code
+        }
+      }
+      selected_payment_method {
+        code
+        title
+      }
+      available_payment_methods {
+        code
+        title
+      }
+    }
+  }
+}
+```
+
+Response:
+```
+{
+  "data": {
+    "setShippingAddressesOnCart": {
+      "cart": {
+        "addresses": [
+          {
+            "postcode": "887766",
+            "address_type": "SHIPPING",
+            "selected_shipping_method": {
+              "carrier_code": ups
+              "method_code": GND
+            },
+          },
+          {
+            "postcode": 887766,
+            "address_type": "BILLING",
+            "selected_shipping_method": {
+              "carrier_code": null,
+              "method_code": null
+              "carrier_title": null
+              "method_title": null
+            }
+          }
+        ]
+      },
+      "selected_payment_method": {
+        "code": null
+        "title": null
+      }
+      "available_payment_methods": [
+        {
+            "code": 'banktransfer'
+            "title": 'Bank Transfer Payment'
+        },
+        {
+            "code": 'checkmo'
+            "title": 'Check / Money order'
+        }
+      ]
+    }
+  }
+}
+```
+
+6) Set Payment Method
+Request:
+```
+mutation {
+  setShippingMethodOnCart (
+    input: {
+      cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
+      payment_method: {
+        code: checkmo
+      }
+    }
+  ) {
+    cart {
+      addresses {
+        postcode
+        address_type
+        selected_shipping_method {
+          carrier_code
+          method_code
+        }
+      }
+      selected_payment_method {
+        code
+      }
+    }
+  }
+}
+```
+
+Response:
+```
+{
+  "data": {
+    "setShippingAddressesOnCart": {
+      "cart": {
+        "addresses": [
+          {
+            "postcode": "887766",
+            "address_type": "SHIPPING",
+            "selected_shipping_method": {
+              "carrier_code": ups
+              "method_code": GND
+            },
+          },
+          {
+            "postcode": 887766,
+            "address_type": "BILLING",
+            "selected_shipping_method": {
+              "carrier_code": null,
+              "method_code": null
+              "carrier_title": null
+              "method_title": null
+            }
+          }
+        ]
+      },
+      "selected_payment_method": {
+        "code": 'checkmo'
+      }
+    }
+  }
+}
+```
+
+7) Place order
+Request:
+```
+mutation {
+  placeOrder (
+    input: {
+        cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
+  ) {
+    order {
+        order_id
+  }
+}
+```
+
+Response:
+```
+{
+  "data": {
+    "placeOrder": {
+        "order": {
+            "order_id": 000000001
+        }
     }
   }
 }
