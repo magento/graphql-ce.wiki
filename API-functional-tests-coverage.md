@@ -51,7 +51,7 @@ $writer = new \SebastianBergmann\CodeCoverage\Report\PHP();
 $writer->process($coverage, '../var/coverage/reports/' . $id . '.cov');
 ```
 
-2) Run tests on a local machine
+2) Run tests on a local machine (Should run tests only from `dev/tests/api-functional/testsuite/Magento/GraphQl/*`)
 As result will be generated coverage reports in '../var/coverage/reports/*' for each requests
 
 3) Run `php phpcov.phar merge ./reports --html=./html` for merging all of reports in one in HTML format
