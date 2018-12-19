@@ -1,8 +1,12 @@
 **Pay attention:** 
 - `xdebux` must be installed
-- `{MagentoInstanceDirectory}/var/coverage` and `{MagentoInstanceDirectory}/var/coverage/reports`should be created manually
 
-1) Modify `/pub/index.php` of a tested instance
+1) Create some dir for reports (for example in `{MagentoInstanceDirectory}/var` directory)
+```
+$ mkdir -p {MagentoInstanceDirectory}/var/coverage/reports
+```
+
+2) Modify `/pub/index.php` (or `index.php` according to `nginx` configuration) of a tested Magento instance
 ```php
 <?php
 /**
@@ -30,10 +34,12 @@ HTML;
     exit(1);
 }
 
+// Patch start
 $coverage = new \SebastianBergmann\CodeCoverage\CodeCoverage;
 $coverage->filter()->addDirectoryToWhitelist('../app/code/Magento/*GraphQl');
 $id = md5(mt_rand());
 $coverage->start($id);
+// Patch end
 
 $params = $_SERVER;
 $params[Bootstrap::INIT_PARAM_FILESYSTEM_DIR_PATHS] = array_replace_recursive(
@@ -50,14 +56,16 @@ $bootstrap = \Magento\Framework\App\Bootstrap::create(BP, $params);
 $app = $bootstrap->createApplication(\Magento\Framework\App\Http::class);
 $bootstrap->run($app);
 
+// Patch start
 $coverage->stop();
 $writer = new \SebastianBergmann\CodeCoverage\Report\PHP();
 $writer->process($coverage, '../var/coverage/reports/' . $id . '.cov');
+// Patch end
 ```
 
 2) Run tests on a local machine.
 Should be run only tests from `dev/tests/api-functional/testsuite/Magento/GraphQl/*`.
-As result will be generated coverage reports in '../var/coverage/reports/*' for each requests.
+As result will be generated coverage reports in '../var/coverage/reports/*' for each request from tests.
 
 3) Merge all of reports in one in HTML format.
 ```
