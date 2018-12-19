@@ -55,3 +55,5 @@ $writer->process($coverage, '../var/coverage/reports/' . $id . '.cov');
 As result will be generated coverage reports in '../var/coverage/reports/*' for each requests
 
 3) Run `php phpcov.phar merge ./reports --html=./html` for merging all of reports in one in HTML format
+
+Pay attention: xdebux must be installed
