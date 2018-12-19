@@ -59,5 +59,11 @@ $writer->process($coverage, '../var/coverage/reports/' . $id . '.cov');
 Should be run only tests from `dev/tests/api-functional/testsuite/Magento/GraphQl/*`.
 As result will be generated coverage reports in '../var/coverage/reports/*' for each requests.
 
-3) Run `php phpcov.phar merge ./reports --html=./html` for merging all of reports in one in HTML format.
-`phpcov.phar` can be retrieved via `wget https://phar.phpunit.de/phpcov.phar` command
+3) Merge all of reports in one in HTML format.
+```
+$ cd var/coverage
+$ mkdir html
+$ wget https://phar.phpunit.de/phpcov.phar
+$ php phpcov.phar merge ./reports --html=./html
+```
+
