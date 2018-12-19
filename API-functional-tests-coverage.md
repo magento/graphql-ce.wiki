@@ -1,4 +1,4 @@
-1) Modify `index.php` of a tested instance
+1) Modify `/pub/index.php` of a tested instance
 ```php
 <?php
 /**
