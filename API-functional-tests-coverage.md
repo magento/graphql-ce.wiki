@@ -56,4 +56,6 @@ As result will be generated coverage reports in '../var/coverage/reports/*' for 
 
 3) Run `php phpcov.phar merge ./reports --html=./html` for merging all of reports in one in HTML format
 
-**Pay attention:** `xdebux` must be installed
+**Pay attention:** 
+- `xdebux` must be installed
+- `{MagentoInstanceDirectory}/var/coverage` and `{MagentoInstanceDirectory}/var/coverage/reports`should be created manually
