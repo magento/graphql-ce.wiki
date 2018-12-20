@@ -19,27 +19,27 @@ Response:
 mutation {
   addSimpleProductsToCart(
     input: {
-      cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX", 
+      cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX",
       cartItems: [
         {
           data: {
-            sku: "Simple-1", 
+            sku: "Simple-1",
             qty: 2
-          }          
+          }
         }
       ]
     }
   ) {
-    
+
     cart {
       items {
         id
-        qty        
+        qty
         product {
-          sku          
+          sku
         }
       }
-    }    
+    }
   }
 }
 ```
@@ -97,14 +97,14 @@ mutation {
           method_code
           carrier_title
           method_title
-        } 
+        }
         available_shipping_methods {
           carrier_code
           method_code
           carrier_title
           method_title
         }
-      }      
+      }
     }
   }
 }
@@ -153,7 +153,89 @@ Response:
 }
 ```
 
-4) Set Billing Address
+4) Set Shipping Method
+```
+mutation {
+  setShippingMethodOnCart (
+    input: {
+      cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
+      shipping_addresses: [
+        {
+          cart_address_id: 25 (???)
+          shipping_method: {
+            carrier_code: ups
+            method_code: GND
+            ups_data {
+                // One of way to set additional data
+            }
+          }
+        }
+      ]
+    }
+  ) {
+    cart {
+      shipping_addresses {
+        postcode
+        selected_shipping_method {
+          carrier_code
+          method_code
+        }
+      }
+      billing_address {
+        postcode
+      }
+      selected_payment_method {
+        code
+        title
+      }
+      available_payment_methods {
+        code
+        title
+      }
+    }
+  }
+}
+```
+
+Response:
+```
+{
+  "data": {
+    "setShippingMethodOnCart": {
+      "cart": {
+        "shipping_addresses": [
+          {
+            "postcode": "887766",
+            "selected_shipping_method": {
+              "carrier_code": ups
+              "method_code": GND
+            },
+          }
+        ]
+      },
+      "selected_payment_method": {
+        "code": null
+        "title": null
+      }
+      "available_payment_methods": [
+        {
+            "code": 'banktransfer'
+            "title": 'Bank Transfer Payment'
+        },
+        {
+            "code": 'checkmo'
+            "title": 'Check / Money order'
+        }
+      ],
+      billing_address: {
+        "postcode": 887766,
+      }
+    }
+  }
+}
+```
+
+5) Set Billing Address
 ```
 mutation {
   setBillingAddressOnCart (
@@ -237,88 +319,6 @@ Response:
         billing_address: {
             "postcode": 887766,
         }
-      }
-    }
-  }
-}
-```
-
-5) Set Shipping Method
-```
-mutation {
-  setShippingMethodOnCart (
-    input: {
-      cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
-      shipping_addresses: [
-        {
-          cart_address_id: 25 (???)
-          shipping_method: {
-            carrier_code: ups
-            method_code: GND
-            ups_data {
-                // One of way to set additional data
-            }
-          }
-        }
-      ]
-    }
-  ) {
-    cart {
-      shipping_addresses {
-        postcode
-        selected_shipping_method {
-          carrier_code
-          method_code
-        }
-      }
-      billing_address {
-        postcode
-      }
-      selected_payment_method {
-        code
-        title
-      }
-      available_payment_methods {
-        code
-        title
-      }
-    }
-  }
-}
-```
-
-Response:
-```
-{
-  "data": {
-    "setShippingMethodOnCart": {
-      "cart": {
-        "shipping_addresses": [
-          {
-            "postcode": "887766",
-            "selected_shipping_method": {
-              "carrier_code": ups
-              "method_code": GND
-            },
-          }
-        ]
-      },
-      "selected_payment_method": {
-        "code": null
-        "title": null
-      }
-      "available_payment_methods": [
-        {
-            "code": 'banktransfer'
-            "title": 'Bank Transfer Payment'
-        },
-        {
-            "code": 'checkmo'
-            "title": 'Check / Money order'
-        }
-      ],
-      billing_address: {
-        "postcode": 887766,
       }
     }
   }
