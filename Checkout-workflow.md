@@ -66,7 +66,6 @@ Response:
 ```
 
 3) Set Shipping Address [DONE]
-Request:
 ```
 mutation {
   setShippingAddressesOnCart(
@@ -155,7 +154,6 @@ Response:
 ```
 
 4) Set Billing Address
-Request:
 ```
 mutation {
   setBillingAddressOnCart (
@@ -246,7 +244,6 @@ Response:
 ```
 
 5) Set Shipping Method
-Request:
 ```
 mutation {
   setShippingMethodOnCart (
@@ -329,7 +326,6 @@ Response:
 ```
 
 6) Set Payment Method
-Request:
 ```
 mutation {
   setPaymentMethodOnCart (
@@ -390,7 +386,6 @@ Response:
 ```
 
 7) Place order
-Request:
 ```
 mutation {
   placeOrder (
