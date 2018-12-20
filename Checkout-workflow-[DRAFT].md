@@ -92,9 +92,8 @@ mutation {
     }
   ) {
     cart {
-      addresses {       
+      shipping_addresses {
         postcode
-        address_type
         selected_shipping_method {
           carrier_code
           method_code
@@ -119,10 +118,9 @@ Response:
   "data": {
     "setShippingAddressesOnCart": {
       "cart": {
-        "addresses": [
+        "shipping_addresses": [
           {
             "postcode": "887766",
-            "address_type": "SHIPPING",
             "selected_shipping_method": {
               "carrier_code": null
               "method_code": null
@@ -149,17 +147,6 @@ Response:
                "method_title": 'Next Day Air Saver'
              }
             ]
-          },
-          {
-            "postcode": null,
-            "address_type": "BILLING",
-            "selected_shipping_method": {
-              "carrier_code": null,
-              "method_code": null
-              "carrier_title": null
-              "method_title": null
-            },
-            "available_shipping_methods": null            
           }
         ]
       }
@@ -190,9 +177,8 @@ mutation {
     }
   ) {
     cart {
-      addresses {       
+      shipping_addresses {
         postcode
-        address_type
         selected_shipping_method {
           carrier_code
           method_code
@@ -205,7 +191,10 @@ mutation {
           carrier_title
           method_title
         }
-      }      
+      }
+      billing_address {
+        postcode
+      }
     }
   }
 }
@@ -217,10 +206,9 @@ Response:
   "data": {
     "setBillingAddressOnCart": {
       "cart": {
-        "addresses": [
+        "shipping_addresses": [
           {
             "postcode": "887766",
-            "address_type": "SHIPPING",
             "selected_shipping_method": {
               "carrier_code": null
               "method_code": null
@@ -243,23 +231,15 @@ Response:
              {
                "carrier_code": 'ups'
                "method_code": '1DP'
-               "carrier_title": 'Next Day Air'
+               "carrier_title": 'United Parcel Service'
                "method_title": 'Next Day Air Saver'
              }
             ]
-          },
-          {
-            "postcode": 887766,
-            "address_type": "BILLING",
-            "selected_shipping_method": {
-              "carrier_code": null,
-              "method_code": null
-              "carrier_title": null
-              "method_title": null
-            },
-            "available_shipping_methods": null
           }
         ]
+        billing_address: {
+            "postcode": 887766,
+        }
       }
     }
   }
@@ -273,25 +253,30 @@ mutation {
   setShippingMethodOnCart (
     input: {
       cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
-      adresses: [
+      shipping_addresses: [
         {
           cart_address_id: 25 (???)
-          shipping_method (s ???): {
+          shipping_method: {
             carrier_code: ups
             method_code: GND
+            ups_data {
+                // One of way to set additional data
+            }
           }
         }
-      ]      
+      ]
     }
   ) {
     cart {
-      addresses {
+      shipping_addresses {
         postcode
-        address_type
         selected_shipping_method {
           carrier_code
           method_code
         }
+      }
+      billing_address {
+        postcode
       }
       selected_payment_method {
         code
@@ -312,24 +297,13 @@ Response:
   "data": {
     "setShippingMethodOnCart": {
       "cart": {
-        "addresses": [
+        "shipping_addresses": [
           {
             "postcode": "887766",
-            "address_type": "SHIPPING",
             "selected_shipping_method": {
               "carrier_code": ups
               "method_code": GND
             },
-          },
-          {
-            "postcode": 887766,
-            "address_type": "BILLING",
-            "selected_shipping_method": {
-              "carrier_code": null,
-              "method_code": null
-              "carrier_title": null
-              "method_title": null
-            }
           }
         ]
       },
@@ -346,7 +320,10 @@ Response:
             "code": 'checkmo'
             "title": 'Check / Money order'
         }
-      ]
+      ],
+      billing_address: {
+        "postcode": 887766,
+      }
     }
   }
 }
@@ -361,17 +338,22 @@ mutation {
       cart_id: "vpLKDPvz0F2P2J3ksx97ZcSHUA95a8PX"
       payment_method: {
         code: checkmo
+        checkmo_data: {
+            // One of way to set additional data
+        }
       }
     }
   ) {
     cart {
-      addresses {
+      shipping_addresses {
         postcode
-        address_type
         selected_shipping_method {
           carrier_code
           method_code
         }
+      }
+      billing_address {
+        postcode
       }
       selected_payment_method {
         code
@@ -387,26 +369,18 @@ Response:
   "data": {
     "setPaymentMethodOnCart": {
       "cart": {
-        "addresses": [
+        "shipping_addresses": [
           {
             "postcode": "887766",
-            "address_type": "SHIPPING",
             "selected_shipping_method": {
               "carrier_code": ups
               "method_code": GND
             },
           },
-          {
-            "postcode": 887766,
-            "address_type": "BILLING",
-            "selected_shipping_method": {
-              "carrier_code": null,
-              "method_code": null
-              "carrier_title": null
-              "method_title": null
-            }
-          }
         ]
+        billing_address: {
+          "postcode": 887766,
+        }
       },
       "selected_payment_method": {
         "code": 'checkmo'
