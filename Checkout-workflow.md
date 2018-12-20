@@ -1,4 +1,4 @@
-1) Create empty cart
+1) Create empty cart [DONE]
 Request:
 ```
 mutation {
@@ -15,7 +15,7 @@ Response:
 }
 ```
 
-2) Add Product to Cart
+2) Add Product to Cart [DONE]
 ```
 mutation {
   addSimpleProductsToCart(
@@ -66,7 +66,7 @@ Response:
 }
 ```
 
-3) Set Shipping Address
+3) Set Shipping Address [DONE]
 Request:
 ```
 mutation {
