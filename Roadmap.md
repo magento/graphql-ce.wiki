@@ -42,8 +42,8 @@ For details on the items below, please search the [issues list](https://github.c
       - [x] Set Shipping Address on Cart
    - [ ] Products
       - [ ] Swatch color code/image data    
-   - [x] Customer
-      - [x] Create customer account
+   - [ ] Customer
+      - [ ] Create customer account
    - [x] CMS
       - [x] Return rendered content for product, category fields
    - [ ] My Account
