@@ -1,0 +1,101 @@
+Magento GraphQL Roadmap items are typically planned by milestone. You can filter our [Task Board](https://app.zenhub.com/workspaces/graphql-ce-5ac50492bdeaaf56b9c80e00/boards?milestones=Release%3A%202.3.1%232019-02-01&filterLogic=any&repos=128075669) by milestone to see a more clear picture of short-term work.
+
+For a visual view of how the tasks are organized by area, see our ["Mind Map"](https://www.mindmeister.com/1094880388?t=a5LVAQ71Vq)
+
+For details on the items below, please search the [issues list](https://github.com/magento/graphql-ce/issues) 
+ in GitHub (keep in mind they may be closed) or on [DevDocs](https://devdocs.magento.com/guides/v2.3/graphql/index.html).
+
+# 2.3.0
+- [x] Coverage
+   - [x] Products
+      - [x] All product types
+      - [x] Search
+      - [x] Filtering
+      - [x] Sorting
+      - [x] Pagination
+      - [x] Scopes
+      - [x] EAV
+      - [x] Extension attributes
+      - [x] Pricing
+      - [x] Schema documentation
+   - [x] Category
+   - [x] Customer
+      - [x] Customer data
+      - [x] Authentication based on session token
+   - [x] CMS
+      - [x] Pages
+      - [x] Blocks
+   - [x] Store Config
+- [x] Framework
+   - [x] Queries
+   - [x] Mutations
+   - [x] Resolvers
+   - [x] URL Resolution
+# 2.3.1 (~Q1 2019)
+- [ ] Coverage
+   - [ ] Checkout
+      - [x] Create empty Cart
+      - [ ] Fetch guest/registered shopper Cart
+      - [x] Add simple product to Cart
+      - [ ] Add configurable product to Cart
+      - [x] Add/Remove Coupons to/from Cart
+      - [x] Set Shipping Address on Cart
+   - [ ] Products
+      - [ ] Swatch color code/image data    
+   - [x] Customer
+      - [x] Create customer account
+   - [x] CMS
+      - [x] Return rendered content for product, category fields
+   - [ ] My Account
+      - [x] Change account information
+      - [x] Change Newsletter subscription
+      - [ ] Manage address book
+   - [x] Store Config
+      - [x] Extend store config coverage
+- [ ] Framework
+   - [x] Authentication
+      - [x] Generate/revoke customer token
+   - [x] Query complexity limiting 
+   - [ ] Object input types as variables in Query
+# 2.3.2 (~Q2 2019)
+- [ ] Coverage
+   - [ ] Basic Checkout end-to-end flow
+      - [ ] Set Billing Address on Cart
+      - [ ] Manage Shipping Methods on Cart
+      - [ ] Manage Payment Methods on Cart
+      - [ ] Place order
+   - [ ] Product
+      - [ ] MSI support
+- [ ] Framework 
+   - [ ] URL Resolution
+      - [ ] Return SEO-friendly URLs
+# 2.3.3 (~Q3 2019)
+- [ ] Coverage
+   - [ ] Checkout
+      - [ ] Expanded support for payment methods
+      - [ ] Expanded support for shipping methods
+      - [ ] Expanded support for product types
+
+# Long term
+
+## Performance Track
+### [GraphQL Caching](https://github.com/magento/graphql-ce/issues/5)
+Implement caching in GraphQL with the goal of increasing overall round-trip request-response performance, and considering both server-side and client-side (mainly for 3rd party tools) aspects. 
+### [Persistence Layer](https://github.com/magento/graphql-ce/issues/68)
+Persistence layer provides flexible and performant data retrieval and a persistence-agnostic way to declare and store entities. 
+
+## Coverage Track
+### [Checkout Coverage](https://github.com/magento/graphql-ce/issues/1)
+Provides an ability for a developer to create a checkout experience that is completely GraphQL-based. This includes cart manipulations and retrieval, as well as working with payment and shipping methods. 
+### [My Account](https://github.com/magento/graphql-ce/issues/35)
+GraphQL needs to provide sufficient information for a developer to build out the storefront My Account experience for a shopper. This includes being able to fetch, for the logged in customer, My Orders, wishlists, stored payment methods, gift cards, rewards balance, gift registries, product reviews, etc. 
+### [Catalog product coverage](https://github.com/magento/graphql-ce/issues/29)
+This work is intended to improve the coverage of the products query for GraphQL and will be a mixture of bugs and new enhancements. More details in the link above. 
+### [Catalog category coverage](https://github.com/magento/graphql-ce/issues/22)
+This work is intended to improve the capabilities of the Category query by adding things like filtering, more efficient ways to fetch category parents/children, and exposing category-product relationships. 
+
+## Framework Track
+### [Extensibility](https://github.com/magento/graphql-ce/issues/36)
+Making it easy and convenient to extend the GraphQL framework and customize it for the needs of extension developers and solution integrators (SIs).
+### [Framework Improvements](https://github.com/magento/graphql-ce/issues/30)
+There are several improvements we can make to the framework, including partial automation of docs and extensibility of tests
