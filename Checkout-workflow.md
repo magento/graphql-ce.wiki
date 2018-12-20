@@ -1,5 +1,4 @@
 1) Create empty cart [DONE]
-Request:
 ```
 mutation {
   createEmptyCart
