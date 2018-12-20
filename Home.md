@@ -2,43 +2,19 @@
 
 Welcome to the Magento 2 GraphQL Community Project! 
 
-Here is our [ZenHub board](https://app.zenhub.com/workspace/o/magento/graphql-ce/boards?repos=128075669), best viewed with the [Chrome ZenHub extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd). Otherwise, our backlog is organized as a [list of issues](https://github.com/magento/graphql-ce/issues). 
+Here is our [Task Board](https://app.zenhub.com/workspace/o/magento/graphql-ce/boards?repos=128075669), best viewed with the [Chrome ZenHub extension](https://chrome.google.com/webstore/detail/zenhub-for-github/ogcgkffhplmphkaahpmffcafajaocjbd). Otherwise, our backlog is organized as a [list of issues](https://github.com/magento/graphql-ce/issues) in GitHub. 
 
-For the last few months, the internal team has been hard at work on the initial implementation for GraphQL in Magento. GraphQL is a flexible and performant API for building custom front-end experiences, including headless storefronts and PWAs. To learn more about GraphQL, please visit [graphql.org](https://graphql.org/). To get a head start on the GraphQL implementation in Magento, our DevDocs are [here](https://devdocs.magento.com/guides/v2.3/graphql).
+GraphQL is a flexible and performant API for building Magento-based custom front-ends, including headless storefronts, PWAs, and mobile apps. To learn more about GraphQL, please visit [graphql.org](https://graphql.org/). To get a head start on the GraphQL implementation in Magento, our DevDocs are [here](https://devdocs.magento.com/guides/v2.3/graphql).
 
-To join the project, attend a regular meeting or join [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) slack channel.
+# Roadmap
+For details on current status and roadmap, please see [Magento GraphQL Roadmap](https://github.com/magento/graphql-ce/wiki/Roadmap). 
 
-# Status
-Here is our [CURRENT ROADMAP](https://github.com/magento/graphql-ce/wiki/Roadmap). 
-Roughly speaking, our status is the following: 
+# Contribution
 
-### Completed items: 
-* Products 
-* Categories
-* Customer
-* Support for mutations
-* URL resolution for products, categories, CMS pages
-* Support for mutations
-* Create empty Cart
-* Add simple products to Cart
-* Apply/remove coupon to/from Cart
-* Set shipping method on Cart
-* Edit Customer information, including Newsletter subscription
-* Get Store config data
-* Support for CMS pages and blocks
-* Generate/Revoke customer token
+To join the project, attend a weekly meeting or join [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) slack channel (Use http://tinyurl.com/engcom-slack to register)
 
-### Future items: 
-* Support for checkout, payments, shipping, My Account, etc
-* Increased coverage for entities like products and categories
-* Improvements in GraphQL framework
-* Performance related improvements
-
-# Contact Information
-
-**Status meetings**: Every Thursday at 15:00 UTC, https://bluejeans.com/180764326
-
-**Slack channel**: [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS). (Use http://tinyurl.com/engcom-slack to register)
+**Weekly Meetings**: Every Thursday at 15:00 UTC, https://bluejeans.com/180764326
+**Weekly Meeting Recordings**: https://goo.gl/5Q7QAw
 
 # Approach to Implementation
 
@@ -49,10 +25,10 @@ See [Approach to Implementation](Approach-to-Implementation) for the requirement
 See [Issues Board](https://app.zenhub.com/workspace/o/magento/graphql-ce/boards?repos=128075669) on ZenHub for the list of issues.
 
 Pipelines:
-* **New Issues** - newly created items, which have not been discussed yet
-* **Icebox** - candidates for backlog items. Do not take items from this pipeline
+* **New** - newly created items, which have not been discussed or triaged yet
+* **For Grooming** - candidates for backlog items that require further team discussion. Do not take items from this pipeline
+* **Ready to Start** - issues ready to be picked up. Please filter the board by nearest Milestone (usually the next patch release) for the most relevant/prioritized work. 
 * **Investigation** - being investigated by someone to clarify requirements or implementation details
-* **Backlog** - ready for development
 * **In Progress** - in progress by someone
 * **Review/QA** - in review or QA by Magento team
 * **Merging in Progress** - the PR is in being processed by Magento team to be merged to target branch. ❕ The pipeline may also contain items that wait for a related PR in another repository (can be an internal repository and so not visible for community)
@@ -62,7 +38,8 @@ Feel free to add an issue to [the list of issues](https://github.com/magento/gra
 
 ## Labels
 
-* `backward-incompatible` - the fix/implementation might be backward incompatible. Must be resolved before Magento 2.3 release
+* `good first issue` - a good candidate for new contributors to the project 
+* `backward-incompatible` - the fix/implementation might be backward incompatible and needs to be planned for an appropriate release (typically minor release like 2.4, 2.5, etc)
 * `blocker` - the issue blocks resolution of other issue(s). For example, the issue causes a fatal error, which terminates execution of the application and so blocks validation/fixing of other scenarios
 * `investigation-needed` - an investigation is needed. A clear solution is not known yet, the issue can't be taken into development
 * `additional-coverage` - issues which focus on coverage of some functionality with GraphQL API
@@ -86,7 +63,3 @@ All completed GraphQL features are documented on the [dev docs](http://devdocs.m
 # Useful links
 * [Optimizing storefronts with GraphQL in Magento 2](https://community.magento.com/t5/Magento-DevBlog/Optimizing-storefronts-with-GraphQL-in-Magento-2/ba-p/94196)
 * [Magento Web API Technical Vision](https://devdocs.magento.com/guides/v2.3/coding-standards/technical-vision/webapi.html)
-
-# Meeting links
-
-[Magento EngCom Hangout](https://www.youtube.com/watch?v=Ld5FzU0U6M0)
