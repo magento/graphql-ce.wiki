@@ -13,7 +13,7 @@ For details on current status and roadmap, please see [Magento GraphQL Roadmap](
 
 To join the project, attend a weekly meeting or join [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) slack channel (Use http://tinyurl.com/engcom-slack to register)
 
-**Weekly Meetings**: Every Thursday at 15:00 UTC, https://bluejeans.com/180764326
+**Weekly Meetings**: Every Thursday at 16:00 UTC, https://bluejeans.com/7850571097
 
 **Weekly Meeting Recordings**: https://goo.gl/5Q7QAw
 
