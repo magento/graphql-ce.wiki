@@ -7,7 +7,7 @@
 The prototype has support enabled for functioning GraphQl queries through GET requests, which is a necessary prerequisite for caching through varnish.
 
 ### What it does
-The prototype offers 2 plugins
+The prototype offers 2 plugins. Both comes as a part of GraphQlCache module which needs to be enabled.
 
 Query Resolver: Adds cache tags to the resolved queries, which is supposed to be based on the entities being resolved. All the tags are mapped to the varnish hash key and invalidating any of those tags invalidates the cache.
 
