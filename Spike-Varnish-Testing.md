@@ -1,5 +1,4 @@
-**Investigating the Varnish test Plan**
-Spike - Varnish testing#516
+**Investigating on Spike - Varnish testing#516**
 
 **What is Varnish Cache?**
 
