@@ -41,5 +41,20 @@
   </tr>
 
 
+  <tr>
+    <td>Check / Money order</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Credit Card (Authorize.Net)</td>
+    <td></td>
+    <td></td>
+    <td>Credit Card Number, Expiration Date, Card Verification Number</td>
+  </tr>
+
+
   
 </table>
