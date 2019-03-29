@@ -7,10 +7,39 @@
   </tr>
 
   <tr>
+    <td>Credit Card (Braintree)</td>
     <td></td>
+    <td></td>
+    <td>Credit Card Number, Expiration Date, Card Verification Number</td>
+  </tr>
+
+  <tr>
+    <td>PayPal Express Checkout</td>
     <td></td>
     <td></td>
     <td></td>
   </tr>
+  <tr>
+    <td>Cash On Delivery</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+
+  <tr>
+    <td>Bank Transfer Payment</td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr> 
+
+  <tr>
+    <td>Purchase Order</td>
+    <td></td>
+    <td></td>
+    <td>Purchase Order Number</td>
+  </tr>
+
+
   
 </table>
