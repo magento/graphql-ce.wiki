@@ -9,7 +9,7 @@
   <tr>
     <td>Credit Card (Braintree)</td>
     <td></td>
-    <td></td>
+    <td>payment[cc_type]</td>
     <td>Credit Card Number, Expiration Date, Card Verification Number</td>
   </tr>
 
@@ -51,7 +51,7 @@
   <tr>
     <td>Credit Card (Authorize.Net)</td>
     <td></td>
-    <td></td>
+    <td>payment[cc_type]</td>
     <td>Credit Card Number, Expiration Date, Card Verification Number</td>
   </tr>
 
