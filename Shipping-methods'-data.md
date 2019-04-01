@@ -26,39 +26,39 @@
     <td></td>
   </tr>
  <tr>
-    <td>Ground</td>
+    <td>UPS - Ground</td>
     <td>Price, carrier name, method name </td>
     <td>shipping_carrier_code, shipping_method_code</td>
     <td></td>
   </tr>
  <tr>
-    <td>3 Day Select</td>
+    <td>UPS - 3 Day Select</td>
     <td>Price, carrier name, method name </td>
     <td>shipping_carrier_code, shipping_method_code</td>
     <td></td>
   </tr>
 
  <tr>
-    <td>2nd Day Air</td>
+    <td>UPS - 2nd Day Air</td>
     <td>Price, carrier name, method name </td>
     <td>shipping_carrier_code, shipping_method_code</td>
     <td></td>
   </tr>
  <tr>
-    <td>Next Day Air Saver</td>
+    <td>UPS - Next Day Air Saver</td>
     <td>Price, carrier name, method name </td>
     <td>shipping_carrier_code, shipping_method_code</td>
     <td></td>
   </tr>
  <tr>
-    <td>Next Day Air</td>
+    <td>UPS - Next Day Air</td>
     <td>Price, carrier name, method name </td>
     <td>shipping_carrier_code, shipping_method_code</td>
     <td></td>
   </tr>
 
 <tr>
-    <td>Next Day Air Early AM</td>
+    <td>UPS - Next Day Air Early AM</td>
     <td>Price, carrier name, method name </td>
     <td>shipping_carrier_code, shipping_method_code</td>
     <td></td>
