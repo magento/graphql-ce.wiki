@@ -47,9 +47,9 @@ Open question:
 ```php
 interface QueryInterface
 {
-    public function getStructure(): ResolveInfo    
+    public function getStructure(): ResolveInfo;
     public function getArguments(): array;	
-	public function getVariables(): array;
+    public function getVariables(): array;
 }
 ```
 
