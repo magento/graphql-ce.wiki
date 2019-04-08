@@ -11,7 +11,7 @@
 ## Partipicsiants:
 
 #### `ResolverInterface` - entry point from an application
-```
+```php
 interface ResolverInterface
 {
     public function resolve(
@@ -26,12 +26,13 @@ Ideally, initialize and pass just what resolver needed
 
 
 #### `FieldConfigInterface` - represents 'field' GraphQL config element
-```
-interface FieldConfigInterface extends \Magento\Framework\GraphQl\Config\ConfigElementInterface
+```php
+interface FieldConfigInterface 
+    extends \Magento\Framework\GraphQl\Config\ConfigElementInterface
 ```
 
 #### `QueryContextInterface` - represents query context data
-```
+```php
 interface QueryContextInterface
 {
     public function getStore(): StoreInterface;    
@@ -43,7 +44,7 @@ Open question:
 2. Returning whole object or just identificator (store_code, user_id)
 
 #### `QueryInterface` - represents query structure and parameters
-```
+```php
 interface QueryInterface
 {
     public function getStructure(): ResolveInfo    
@@ -56,7 +57,7 @@ interface QueryInterface
 Could be used as data container between resolvers
 
 #### `SearchCriteriaFactoryInreface` - responsible for Search Criteria creating
-```
+```php
 interface SearchCriteriaFactoryInreface
 {
     public function create(QueryInterface $query, QueryContextInterface $queryContext): SearchCriteriaInterface;    
@@ -64,7 +65,7 @@ interface SearchCriteriaFactoryInreface
 ```
 
 #### `DataSearchInterface` - responsible for matching and searching data
-```
+```php
 interface DataSearchInterface
 {
     public function search(SearchCriteriaInterface $searchCriteria): array;    
@@ -76,7 +77,7 @@ Open question:
 3. Covering indexes (when the index contains enough data and don't need to load data from raw source)
 
 #### `DataProviderInterface` - responsible for loading data from raw storage
-```
+```php
 interface DataProviderInterface
 {
     public function load(QueryStructure $queryStructure, QueryContextInterface $queryContext, array $identifiers): DataInterface;    
@@ -84,7 +85,7 @@ interface DataProviderInterface
 ```
 
 #### `QueryOutputProcessingInterface` - responsible for processing data before output (for example set warnings to result)
-```
+```php
 interface QueryOutputProcessingInterface
 {
     public function process(DataInterface $data): void;    
