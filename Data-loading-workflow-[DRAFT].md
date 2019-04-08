@@ -68,6 +68,7 @@ interface SearchCriteriaFactoryInreface
     ): SearchCriteriaInterface;    
 }
 ```
+Could have state for resolving `N+1` problem (descibed bellow).
 
 #### `DataSearchInterface` - responsible for matching and searching data
 ```php
