@@ -62,7 +62,10 @@ Could be used as data container between resolvers
 ```php
 interface SearchCriteriaFactoryInreface
 {
-    public function create(QueryInterface $query, QueryContextInterface $queryContext): SearchCriteriaInterface;    
+    public function create(
+        QueryInterface $query, 
+        QueryContextInterface $queryContext
+    ): SearchCriteriaInterface;    
 }
 ```
 
@@ -70,7 +73,9 @@ interface SearchCriteriaFactoryInreface
 ```php
 interface DataSearchInterface
 {
-    public function search(SearchCriteriaInterface $searchCriteria): array;    
+    public function search(
+        SearchCriteriaInterface $searchCriteria
+    ): array;    
 }
 ```
 Open question:
@@ -82,7 +87,11 @@ Open question:
 ```php
 interface DataProviderInterface
 {
-    public function load(QueryStructure $queryStructure, QueryContextInterface $queryContext, array $identifiers): DataInterface;    
+    public function load(
+        QueryStructure $queryStructure, 
+        QueryContextInterface $queryContext, 
+        array $identifiers
+    ): DataInterface;    
 }
 ```
 
