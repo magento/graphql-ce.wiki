@@ -10,7 +10,7 @@ Data loading[query info, matched identifiers] => loaded data
 
 ## Partipicsiants:
 
-- ResolverInterface - entry point from an application
+- `ResolverInterface` - entry point from an application
 ```
 interface ResolverInterface
 {
