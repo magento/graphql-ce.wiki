@@ -1,18 +1,14 @@
-\Magento\CatalogGraphQl\Model\Resolver\Products\Query\Filter::getProductFields
-
-
 Workflow:
 
-Resolver: [FieldConfigInterface, QueryContextInterface, QueryInterface, QueryInterface]
+[Diagram]
 
+Resolver: [FieldConfigInterface, QueryContextInterface, QueryInterface, QueryInterface]
 Search Criteria creating [query, query parametrs, query context] => SearchCriteria
 Data searhing [SearchCriteria] => matched identifiers
 Data loading[query info, matched identifiers] => loaded data
 
 
-Partipicsiants:
-
-Resolver:
+## Partipicsiants:
 
 - ResolverInterface - entry point from an application
 ```
