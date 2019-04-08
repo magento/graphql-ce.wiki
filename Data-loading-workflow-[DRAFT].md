@@ -10,14 +10,14 @@ Workflow:
 
 ## Partipicsiants:
 
-- `ResolverInterface` - entry point from an application
+#### `ResolverInterface` - entry point from an application
 ```
 interface ResolverInterface
 {
     public function resolve(
         FieldConfigInterface $fieldConfig,
-        QueryInterface $query,
-        QueryContextInterface $queryContext,        
+        QueryContextInterface $queryContext,
+        QueryInterface $query,                
         array $parentResolvedValue = []
     );
 }
@@ -25,12 +25,12 @@ interface ResolverInterface
 Ideally, initialize and pass just what resolver needed
 
 
-- `FieldConfigInterface` - represents 'field' GraphQL config element
+#### `FieldConfigInterface` - represents 'field' GraphQL config element
 ```
 interface FieldConfigInterface extends \Magento\Framework\GraphQl\Config\ConfigElementInterface
 ```
 
-- `QueryContextInterface` - represents context data
+#### `QueryContextInterface` - represents query context data
 ```
 interface QueryContextInterface
 {
@@ -42,7 +42,7 @@ Open question:
 1. Immutability with setExtensionAttribues (for example for collect warnings)
 2. Returning whole object or just identificator (store_code, user_id)
 
-- `QueryInterface` -  represents query structure and parameters
+#### `QueryInterface` - represents query structure and parameters
 ```
 interface QueryInterface
 {
@@ -52,9 +52,10 @@ interface QueryInterface
 }
 ```
 
-- `array $parentResolvedValue` - contains values resolved by parrent resolvers (container between resolvers)
+#### `array $parentResolvedValue` - contains values resolved by parrent resolvers 
+Could be used as data container between resolvers
 
-- SearchCriteriaFactoryInreface - responsible for Search Criteria creating
+#### `SearchCriteriaFactoryInreface` - responsible for Search Criteria creating
 ```
 interface SearchCriteriaFactoryInreface
 {
@@ -62,7 +63,7 @@ interface SearchCriteriaFactoryInreface
 }
 ```
 
-- DataSearchInterface - responsible for matching and searching data
+#### `DataSearchInterface` - responsible for matching and searching data
 ```
 interface DataSearchInterface
 {
@@ -70,11 +71,11 @@ interface DataSearchInterface
 }
 ```
 Open question:
-- Format of output data
-- Work with current search API or using a lighter version
-- Covering indexes (when the index contains enough data and don't need to load data from raw source)
+1. A format of output data
+2. Work with current search API or using a lighter version
+3. Covering indexes (when the index contains enough data and don't need to load data from raw source)
 
-- DataProviderInterface - responsible for loading data from raw storage
+#### `DataProviderInterface` - responsible for loading data from raw storage
 ```
 interface DataProviderInterface
 {
@@ -82,7 +83,7 @@ interface DataProviderInterface
 }
 ```
 
-- QueryOutputProcessingInterface - responsible for processing data before output (for example set warnings to result)
+#### `QueryOutputProcessingInterface` - responsible for processing data before output (for example set warnings to result)
 ```
 interface QueryOutputProcessingInterface
 {
