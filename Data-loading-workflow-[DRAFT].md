@@ -2,10 +2,10 @@ Workflow:
 
 [Diagram]
 
-Resolver: [FieldConfigInterface, QueryContextInterface, QueryInterface, QueryInterface]
-Search Criteria creating [query, query parametrs, query context] => SearchCriteria
-Data searhing [SearchCriteria] => matched identifiers
-Data loading[query info, matched identifiers] => loaded data
+1. Resolver: [FieldConfigInterface, QueryContextInterface, QueryInterface, QueryInterface]
+2. Search Criteria creating [query, query parametrs, query context] => SearchCriteria
+3. Data searhing [SearchCriteria] => matched identifiers
+4. Data loading[query info, matched identifiers] => loaded data
 
 
 ## Partipicsiants:
@@ -15,11 +15,11 @@ Data loading[query info, matched identifiers] => loaded data
 interface ResolverInterface
 {
     public function resolve(
-		FieldConfigInterface $fieldConfig, 
-		QueryContextInterface $queryContext, 
-		QueryInterface $query, 
-		array parentResolvedValue = []
-	);
+        FieldConfigInterface $fieldConfig,
+        QueryInterface $query,
+        QueryContextInterface $queryContext,        
+        array $parentResolvedValue = []
+    );
 }
 ```
 Ideally, initialize and pass just what resolver needed
@@ -27,7 +27,7 @@ Ideally, initialize and pass just what resolver needed
 
 - `FieldConfigInterface` - represents 'field' GraphQL config element
 ```
-\Magento\Framework\GraphQl\Config\ConfigElementInterface
+interface FieldConfigInterface extends \Magento\Framework\GraphQl\Config\ConfigElementInterface
 ```
 
 - `QueryContextInterface` - represents context data
@@ -39,9 +39,8 @@ interface QueryContextInterface
 }
 ```
 Open question: 
-- Immutability with setExtensionAttribues (for example for collect warnings)
-- Returning whole object or just identificator (store_code, user_id)
-
+1. Immutability with setExtensionAttribues (for example for collect warnings)
+2. Returning whole object or just identificator (store_code, user_id)
 
 - `QueryInterface` -  represents query structure and parameters
 ```
