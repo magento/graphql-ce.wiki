@@ -93,7 +93,8 @@ interface DataProviderInterface
     public function load(
         QueryStructure $queryStructure, 
         QueryContextInterface $queryContext, 
-        array $identifiers
+        array $identifiers,
+        array $parentResolvedValue = []
     ): DataInterface;    
 }
 ```
