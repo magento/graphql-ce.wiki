@@ -126,12 +126,13 @@ return $this->valueFactory->create(function () use ($query, $queryContext) {
 
 ```xml
 <type name="Magento\Framework\GraphQl\Query\RequestMapping">
-        <arguments>
-            <argument name="categories" xsi:type="array">
-                <item name="data_filter" xsi:type="class [not object]">CategoryDataSearch</item>
-                <item name="data_provider" xsi:type="class [not object]">CategoryDataProvider</item>
-                <item name="output_data_processor" xsi:type="class [not object]">CategoryOutputDataProcessorChain</item>
-            </argument>
-        </arguments>
+   <arguments>
+       <argument name="categories" xsi:type="array">
+           <item name="deferred" xsi:type="bool">false</item>
+           <item name="data_filter" xsi:type="class [not object]">CategoryDataSearch</item>
+           <item name="data_provider" xsi:type="class [not object]">CategoryDataProvider</item>
+           <item name="output_data_processor" xsi:type="class [not object]">CategoryOutputDataProcessorChain</item>
+       </argument>
+   </arguments>
 </type>
 ```
