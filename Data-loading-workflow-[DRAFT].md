@@ -1,6 +1,6 @@
 ## Workflow
 
-[Diagram]
+[Diagram]: participants
 
 1. Resolver: [FieldConfigInterface, QueryContextInterface, QueryInterface, QueryInterface]
 2. Search Criteria creating [query, query parametrs, query context] => SearchCriteria
@@ -8,7 +8,7 @@
 4. Data loading[query info, matched identifiers] => loaded data
 
 
-## Resolver input parameters
+## Resolving
 
 #### `ResolverInterface` - entry point from an application
 ```php
@@ -56,7 +56,7 @@ interface QueryInterface
 #### `array $parentResolvedValue` - contains values resolved by parrent resolvers 
 Could be used as data container between resolvers
 
-## Data searching participants
+## Data searching/matching
 
 #### `SearchCriteriaFactoryInreface` - responsible for Search Criteria creating
 ```php
@@ -83,7 +83,7 @@ Open question:
 2. Work with current search API or using a lighter version
 3. Covering indexes (when the index contains enough data and don't need to load data from raw source)
 
-## Data loading participants
+## Data loading
 
 #### `DataProviderInterface` - responsible for loading data from raw storage
 ```php
