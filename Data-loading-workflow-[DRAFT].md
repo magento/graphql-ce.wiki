@@ -58,7 +58,7 @@ interface QueryInterface
 #### `array $parentResolvedValue` - contains values resolved by parrent resolvers 
 Could be used as data container between resolvers
 
-### Data loading workflow partipiciants
+### Data loading workflow participants
 
 #### `SearchCriteriaFactoryInreface` - responsible for Search Criteria creating
 ```php
