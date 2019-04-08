@@ -58,7 +58,7 @@ Could be used as data container between resolvers
 
 ## Data searching/matching
 
-#### `SearchCriteriaFactoryInreface` - responsible for Search Criteria creating
+#### `SearchCriteriaFactoryInreface` || `SearchCriteriaBuilderInreface` - responsible for Search Criteria creating
 ```php
 interface SearchCriteriaFactoryInreface
 {
@@ -107,6 +107,17 @@ interface QueryOutputProcessingInterface
 Base implementation works with `\GraphQL\Executor\ExecutionResult` (webonyx)
 
 ## N + 1 problem
+```php
+// Child resolver
+$this->searchCriteriaBuilder->addFilter(...);
+
+return $this->valueFactory->create(function () use ($query, $queryContext) {
+    $searchCriteria = $this->searchCriteriaBuilder->create();
+    $searchResult = $dataSearch->search($searchCriteria);
+    $data = $this->dataProvider->load($query, $queryContext, $searchResult);
+    return $data;
+});
+```
 
 ## Improvements
 - Resolver could be mutual for all queries: register 'DataSearchInterface' and `DataProviderInterface` per GraphQL type
