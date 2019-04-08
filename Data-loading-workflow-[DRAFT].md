@@ -8,9 +8,7 @@
 4. Data loading[query info, matched identifiers] => loaded data
 
 
-## Partipicsiants:
-
-### Resolver input parameters
+## Resolver input parameters
 
 #### `ResolverInterface` - entry point from an application
 ```php
