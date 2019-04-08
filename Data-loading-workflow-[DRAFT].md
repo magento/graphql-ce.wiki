@@ -64,7 +64,7 @@ interface SearchCriteriaFactoryInreface
 {
     public function create(
         QueryInterface $query, 
-        QueryContextInterface $queryContext
+        [QueryContextInterface $queryContext]
     ): SearchCriteriaInterface;    
 }
 ```
