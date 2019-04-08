@@ -103,3 +103,6 @@ interface QueryOutputProcessingInterface
 }
 ```
 Base implementation works with `\GraphQL\Executor\ExecutionResult` (webonyx)
+
+## Improvements
+- Resolver could be mutual for all queries: register 'DataSearchInterface' and `DataProviderInterface` per GraphQL type
