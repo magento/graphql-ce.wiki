@@ -115,7 +115,7 @@ $this->searchCriteriaBuilder->addFilter(...);
 
 return $this->valueFactory->create(function () use ($query, $queryContext) {
     $searchCriteria = $this->searchCriteriaBuilder->create();
-    $searchResult = $dataSearch->search($searchCriteria);
+    $searchResult = $this->dataSearch->search($searchCriteria);
     $data = $this->dataProvider->load($query, $queryContext, $searchResult);
     return $data;
 });
@@ -135,4 +135,18 @@ return $this->valueFactory->create(function () use ($query, $queryContext) {
        </argument>
    </arguments>
 </type>
+```
+
+```php
+public function resolve(...)
+    {
+        // ...
+        if (false === $this->queryConfiguration->isDeferred()) {
+            $searchCriteria = $this->searchCriteriaBuilder->create();
+            $searchResult = $this->dataSearchRegistry->get($queryId)->search($searchCriteria);
+            $data = $this->dataProviderRegistry->get($queryId)->load($query, $queryContext, $searchResult);
+            $processedData = $this->dataOutputProcessorRegistry->get($queryId)->process($data);
+            return $processedData;
+        }
+    }
 ```
