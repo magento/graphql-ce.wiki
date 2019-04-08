@@ -56,7 +56,7 @@ interface QueryInterface
 #### `array $parentResolvedValue` - contains values resolved by parrent resolvers 
 Could be used as data container between resolvers
 
-## Data loading workflow participants
+## Data searching participants
 
 #### `SearchCriteriaFactoryInreface` - responsible for Search Criteria creating
 ```php
@@ -83,6 +83,8 @@ Open question:
 2. Work with current search API or using a lighter version
 3. Covering indexes (when the index contains enough data and don't need to load data from raw source)
 
+## Data loading participants
+
 #### `DataProviderInterface` - responsible for loading data from raw storage
 ```php
 interface DataProviderInterface
@@ -103,6 +105,8 @@ interface QueryOutputProcessingInterface
 }
 ```
 Base implementation works with `\GraphQL\Executor\ExecutionResult` (webonyx)
+
+## N + 1 problem
 
 ## Improvements
 - Resolver could be mutual for all queries: register 'DataSearchInterface' and `DataProviderInterface` per GraphQL type
