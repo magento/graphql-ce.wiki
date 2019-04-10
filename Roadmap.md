@@ -34,12 +34,7 @@ For details on the items below, please search the [issues list](https://github.c
 # 2.3.1 (~Q1 2019)
 - [ ] Coverage
    - [ ] Checkout
-      - [x] Create empty Cart
-      - [ ] Fetch guest/registered shopper Cart
-      - [x] Add simple product to Cart
-      - [ ] Add configurable product to Cart
-      - [x] Add/Remove Coupons to/from Cart
-      - [x] Set Shipping Address on Cart
+      
    - [ ] Products
       - [ ] Swatch color code/image data 
       - [x] Absolute image paths for products and extended image info
@@ -71,6 +66,12 @@ For details on the items below, please search the [issues list](https://github.c
       - [ ] Manage Shipping Methods on Cart
       - [ ] Manage Payment Methods on Cart
       - [ ] Place order
+      - [ ] Create empty Cart
+      - [ ] Fetch guest/registered shopper Cart
+      - [ ] Add simple product to Cart
+      - [ ] Add configurable product to Cart
+      - [ ] Add/Remove Coupons to/from Cart
+      - [ ] Set Shipping Address on Cart
    - [ ] Product
       - [ ] MSI support
 - [ ] Framework 
