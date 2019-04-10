@@ -41,20 +41,27 @@ For details on the items below, please search the [issues list](https://github.c
       - [x] Add/Remove Coupons to/from Cart
       - [x] Set Shipping Address on Cart
    - [ ] Products
-      - [ ] Swatch color code/image data    
+      - [ ] Swatch color code/image data 
+      - [x] Absolute image paths for products and extended image info
+      - [x] URL rewrites for products
+      - [x] Fields that support WYSIWYG are rendered by default​
    - [ ] Customer
-      - [ ] Create customer account
+      - [x] Create customer account
    - [x] CMS
       - [x] Return rendered content for product, category fields
    - [ ] My Account
       - [x] Change account information
       - [x] Change Newsletter subscription
-      - [ ] Manage address book
+      - [x] Manage address book
+      - [x] Downloadable products
+      - [x] My Orders
+      - [x] Change password
+      - [x] Wishlist
    - [x] Store Config
       - [x] Extend store config coverage
 - [ ] Framework
    - [x] Authentication
-      - [x] Generate/revoke customer token
+   - [x] Generate/revoke customer token
    - [x] Query complexity limiting 
    - [ ] Object input types as variables in Query
 # 2.3.2 (~Q2 2019)
