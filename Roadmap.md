@@ -69,7 +69,6 @@ For details on the items below, please search the [issues list](https://github.c
       - [x] Create empty Cart
       - [x] Fetch guest/registered shopper Cart
       - [x] Add simple product to Cart
-      - [ ] Add configurable product to Cart
       - [x] Add/Remove Coupons to/from Cart
       - [x] Set Shipping Address on Cart
 ## Performance Track
@@ -83,6 +82,9 @@ Implement caching in GraphQL with the goal of increasing overall round-trip requ
 - [ ] Coverage
  - [ ] Product
       - [ ] MSI support
+ - [ ] Checkout
+      - [ ] Add configurable product to Cart
+      - [ ] Add bundled product to Cart
    - [ ] Checkout
       - [ ] Expanded support for payment methods
       - [ ] Expanded support for shipping methods
