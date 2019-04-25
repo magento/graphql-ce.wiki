@@ -62,23 +62,27 @@ For details on the items below, please search the [issues list](https://github.c
 # 2.3.2 (~Q2 2019)
 - [ ] Coverage
    - [ ] Basic Checkout end-to-end flow
-      - [ ] Set Billing Address on Cart
-      - [ ] Manage Shipping Methods on Cart
-      - [ ] Manage Payment Methods on Cart
-      - [ ] Place order
-      - [ ] Create empty Cart
-      - [ ] Fetch guest/registered shopper Cart
-      - [ ] Add simple product to Cart
+      - [x] Set Billing Address on Cart
+      - [x] Manage Shipping Methods on Cart
+      - [x] Manage Payment Methods on Cart
+      - [x] Place order
+      - [x] Create empty Cart
+      - [x] Fetch guest/registered shopper Cart
+      - [x] Add simple product to Cart
       - [ ] Add configurable product to Cart
-      - [ ] Add/Remove Coupons to/from Cart
-      - [ ] Set Shipping Address on Cart
-   - [ ] Product
-      - [ ] MSI support
+      - [x] Add/Remove Coupons to/from Cart
+      - [x] Set Shipping Address on Cart
+## Performance Track
+### [GraphQL Caching](https://github.com/magento/graphql-ce/issues/5)
+Implement caching in GraphQL with the goal of increasing overall round-trip request-response performance, and considering both server-side and client-side (mainly for 3rd party tools) aspects. 
+  
+# 2.3.3 (~Q3 2019)
 - [ ] Framework 
    - [ ] URL Resolution
       - [ ] Return SEO-friendly URLs
-# 2.3.3 (~Q3 2019)
 - [ ] Coverage
+ - [ ] Product
+      - [ ] MSI support
    - [ ] Checkout
       - [ ] Expanded support for payment methods
       - [ ] Expanded support for shipping methods
@@ -86,9 +90,7 @@ For details on the items below, please search the [issues list](https://github.c
 
 # Long term
 
-## Performance Track
-### [GraphQL Caching](https://github.com/magento/graphql-ce/issues/5)
-Implement caching in GraphQL with the goal of increasing overall round-trip request-response performance, and considering both server-side and client-side (mainly for 3rd party tools) aspects. 
+
 ### [Persistence Layer](https://github.com/magento/graphql-ce/issues/68)
 Persistence layer provides flexible and performant data retrieval and a persistence-agnostic way to declare and store entities. 
 
