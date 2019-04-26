@@ -31,7 +31,7 @@ For details on the items below, please search the [issues list](https://github.c
    - [x] Mutations
    - [x] Resolvers
    - [x] URL Resolution
-# 2.3.1 (~Q1 2019)
+# 2.3.1 
 - [ ] Coverage
    - [ ] Checkout
       
@@ -59,7 +59,7 @@ For details on the items below, please search the [issues list](https://github.c
    - [x] Generate/revoke customer token
    - [x] Query complexity limiting 
    - [ ] Object input types as variables in Query
-# 2.3.2 (~Q2 2019)
+# 2.3.2 (~Q3 2019)
 - [ ] Coverage
    - [ ] Basic Checkout end-to-end flow
       - [x] Set Billing Address on Cart
@@ -75,7 +75,7 @@ For details on the items below, please search the [issues list](https://github.c
 ### [GraphQL Caching](https://github.com/magento/graphql-ce/issues/5)
 Implement caching in GraphQL with the goal of increasing overall round-trip request-response performance, and considering both server-side and client-side (mainly for 3rd party tools) aspects. 
   
-# 2.3.3 (~Q3 2019)
+# 2.3.3 (~Q4 2019)
 - [ ] Framework 
    - [ ] URL Resolution
       - [ ] Return SEO-friendly URLs
