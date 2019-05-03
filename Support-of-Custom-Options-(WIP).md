@@ -1,8 +1,8 @@
-| Product                 | Field | Area | Radio | Drop_down | Checkbox | Multiple | Date | Time | DateTime | 
-|-------------------------|-------|------|---|---|---|---|---|---|---|
-| Simple Product          |       |      |   |   |   |   |   |   |   |
-| Configurable Product    |       |      |   |   |   |   |   |   |   |
-| Downloadable Product    |       |      |   |   |   |   |   |   |   |
-| Virtual Product         |       |      |   |   |   |   |   |   |   |
-| Bundle Product          |       |      |   |   |   |   |   |   |   |
-| Grouped Product         |       |      |   |   |   |   |   |   |   |
+| Product              | Field              | Area               | Radio              | Drop_down          | Checkbox           | Multiple           | Date               | Time               | DateTime           | File               |
+|----------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|
+| Simple Product       | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |                    |
+| Configurable Product |                    |                    |                    |                    |                    |                    |                    |                    |                    |                    |
+| Downloadable Product |                    |                    |                    |                    |                    |                    |                    |                    |                    |                    |
+| Virtual Product      |                    |                    |                    |                    |                    |                    |                    |                    |                    |                    |
+| Bundle Product       |                    |                    |                    |                    |                    |                    |                    |                    |                    |                    |
+| Grouped Product      |                    |                    |                    |                    |                    |                    |                    |                    |                    |                    |
