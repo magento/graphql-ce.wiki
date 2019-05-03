@@ -1,4 +1,4 @@
-| Product                 | Field | Area | Radio | Drop_down | Checkbox | Multiple |   |   |   | 
+| Product                 | Field | Area | Radio | Drop_down | Checkbox | Multiple | Date | Time | DateTime | 
 |-------------------------|-------|------|---|---|---|---|---|---|---|
 | Simple Product          |       |      |   |   |   |   |   |   |   |
 | Configurable Product    |       |      |   |   |   |   |   |   |   |
