@@ -1,1 +1,8 @@
-# Support of Custom Options (WIP)
+| Product                 | Field    | Area | 
+|-------------------------|----------|------|
+| Simple Product          |          |      |     
+| Configurable Product    |          |      |
+| Downloadable Product    |          |      |
+| Virtual Product         |          |      |
+| Bundle Product          |          |      |
+| Grouped Product         |          |      |
