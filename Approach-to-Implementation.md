@@ -21,5 +21,5 @@
 # Backward compatibility policy
 
 * For GraphQl project - only schema can be counted as a contract;
-* Only schema should be taken into account while development for backward compatibility needs;
+* Only schema should be taken into account for backward compatibility needs;
 * GraphQl PHP codebase should not follow [Backward compatible development guide](https://devdocs.magento.com/guides/v2.3/contributor-guide/backward-compatible-development/);
