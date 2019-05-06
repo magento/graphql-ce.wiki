@@ -17,3 +17,9 @@
    * Internal Magento builds  - results provided by the Magento team, if there are any issues
 1. GraphQL implementation must not require changes to non-GraphQL modules, except for addition of missing extension points
 1. GraphQL should be fully modular and Magento should function properly with or without it
+
+# Backward compatibility policy
+
+* For GraphQl project - only schema can be counted as a contract;
+* Only schema should be taken into account while development for backward compatibility needs;
+* GraphQl PHP codebase should not follow [Backward compatible development guide](https://devdocs.magento.com/guides/v2.3/contributor-guide/backward-compatible-development/);
