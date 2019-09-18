@@ -35,8 +35,7 @@ For details on the items below, please search the [issues list](https://github.c
 - [ ] Coverage
    - [ ] Checkout
       
-   - [ ] Products
-      - [ ] Swatch color code/image data 
+   - [ ] Products 
       - [x] Absolute image paths for products and extended image info
       - [x] URL rewrites for products
       - [x] Fields that support WYSIWYG are rendered by default​
@@ -77,24 +76,35 @@ Implement caching in GraphQL with the goal of increasing overall round-trip requ
   
 # 2.3.3 (~Q4 2019)
 - [ ] Framework 
-   - [ ] URL Resolution
-      - [ ] Return SEO-friendly URLs
+   - [x] URL Resolution
+      - [x] Return SEO-friendly URLs
 - [ ] Coverage
- - [ ] Product
-      - [ ] MSI support
-      - [ ] Custom product options
-   - [ ] Checkout
-      - [ ] Expanded support for payment methods
-           - [ ] Authorize.net (Accept.js)
-           - [ ] PayPal 
-           - [ ] Gift Cards
-           - [ ] Store Credit
+   - [x] MyAccount
+        - [x] Address management 
+        - [x] Customer order list
+        - [x] Downloadable products
+        - [x] Billing agreements
+   - [x] Product
+        - [x] MSI support
+        - [x] Custom product options
+        - [x] Swatch color code/image data
+   - [x] Checkout
+      - [x] Expanded support for payment methods
+           - [x] Authorize.net (Accept.js)
+           - [x] PayPal 
+           - [x] Gift Cards
+           - [x] Store Credit
       - [ ] Expanded support for shipping methods
+           - [x] USPS
+           - [x] UPS 
+           - [x] DHL
+           - [x] Free Shipping
+           - [x] Table Rates
       - [ ] Expanded support for product types
-           - [ ] Simple Product
-           - [ ] Configurable Product
-           - [ ] Virtual Product
-           - [ ] Gift Card
+           - [x] Simple Product
+           - [x] Configurable Product
+           - [x] Virtual Product
+           - [x] Gift Card
 
 # Long term
 
