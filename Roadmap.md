@@ -86,6 +86,8 @@ Implement caching in GraphQL with the goal of increasing overall round-trip requ
         - [x] Billing agreements
    - [x] Product
         - [x] MSI support
+             -[x] Only X left in stock
+             -[x] Stock status
         - [x] Custom product options
    - [x] Checkout
       - [x] Expanded support for payment methods
