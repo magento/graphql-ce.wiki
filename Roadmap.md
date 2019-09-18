@@ -87,7 +87,6 @@ Implement caching in GraphQL with the goal of increasing overall round-trip requ
    - [x] Product
         - [x] MSI support
         - [x] Custom product options
-        - [x] Swatch color code/image data
    - [x] Checkout
       - [x] Expanded support for payment methods
            - [x] Authorize.net (Accept.js)
@@ -106,6 +105,27 @@ Implement caching in GraphQL with the goal of increasing overall round-trip requ
            - [x] Virtual Product
            - [x] Gift Card
 
+# 2.3.4 (~Q1 2020)
+- [ ] Coverage
+   - [ ] MyAccount
+        - [ ] Order details by order number
+        - [ ] Invoice details by order number
+        - [ ] Shipping details by order number
+        - [ ] Refund details by order number
+        - [ ] My rating & reviews
+        - [ ] Compare lists
+   - [ ] Product
+        - [ ] Root category ID
+        - [ ] Product Discount data ($ off & % off)
+        - [ ] Swatch color code/image data
+        - [ ] Product pricing redesign
+        - [ ] Category filtering
+   - [ ] Cart
+      - [ ] Cart discounts (item level & cart level)
+      - [ ] Expanded support for product types
+           - [ ] Bundled Product
+           - [ ] Grouped Product
+           - [ ] Downloadable Product
 # Long term
 
 
