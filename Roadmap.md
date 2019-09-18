@@ -82,13 +82,19 @@ Implement caching in GraphQL with the goal of increasing overall round-trip requ
 - [ ] Coverage
  - [ ] Product
       - [ ] MSI support
- - [ ] Checkout
-      - [ ] Add configurable product to Cart
-      - [ ] Add bundled product to Cart
+      - [ ] Custom product options
    - [ ] Checkout
       - [ ] Expanded support for payment methods
+           - [ ] Authorize.net (Accept.js)
+           - [ ] PayPal 
+           - [ ] Gift Cards
+           - [ ] Store Credit
       - [ ] Expanded support for shipping methods
       - [ ] Expanded support for product types
+           - [ ] Simple Product
+           - [ ] Configurable Product
+           - [ ] Virtual Product
+           - [ ] Gift Card
 
 # Long term
 
