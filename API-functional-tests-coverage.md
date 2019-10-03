@@ -129,7 +129,18 @@ $writer = new \SebastianBergmann\CodeCoverage\Report\PHP();
 $writer->process($coverage, '../var/coverage/reports/' . $id . '.cov');
 // Patch end
 ```
+
 ### Install Magento and configure your instance to run api-functional tests
+
+### Payment Gateways
+Copy mocks for Payment Gateways and upgrade your instance:
+```shell
+cp dev/tests/api-functional/_files/Magento/{TestModuleAuthorizenetAcceptjs,TestModuleBraintree,TestModuleFedex,TestModuleUsps} app/code/Magento/ -rv;
+
+rm -rf var/* generated/* -v;
+php bin/magento setup:upgrade;
+php bin/magento cache:flush
+```
 
 ### Run tests on a local machine.
 Should be run only tests from `dev/tests/api-functional/testsuite/Magento/GraphQl/*`.
