@@ -135,6 +135,14 @@ $writer->process($coverage, '../var/coverage/reports/' . $id . '.cov');
 Should be run only tests from `dev/tests/api-functional/testsuite/Magento/GraphQl/*`.
 As result will be generated coverage reports in '../var/coverage/reports/*' for each request from tests.
 
+Example:
+```shell
+php `pwd`/vendor/phpunit/phpunit/phpunit \
+--configuration `pwd`/dev/tests/api-functional/phpunit_graphql.xml \
+`pwd`/dev/tests/api-functional/testsuite/Magento/GraphQl/DownloadableProduct
+
+```
+
 ### Merge all of reports in one in HTML format.
 ```
 $ cd var/coverage
