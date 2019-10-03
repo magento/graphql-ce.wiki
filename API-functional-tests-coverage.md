@@ -73,7 +73,7 @@ $writer->process($coverage, 'var/coverage/reports/' . $id . '.cov');
 ```
 
 #### Nginx
-2) Modify `/pub/index.php` (or `index.php` according to `nginx` configuration) of a tested Magento instance
+you should replace the content of your `/var/www/html/graphql-ce/pub/index.php` (or `index.php` according to `nginx` configuration) with next code snippet:
 ```php
 <?php
 /**
@@ -129,12 +129,13 @@ $writer = new \SebastianBergmann\CodeCoverage\Report\PHP();
 $writer->process($coverage, '../var/coverage/reports/' . $id . '.cov');
 // Patch end
 ```
+### Install Magento and configure your instance to run api-functional tests
 
-2) Run tests on a local machine.
+### Run tests on a local machine.
 Should be run only tests from `dev/tests/api-functional/testsuite/Magento/GraphQl/*`.
 As result will be generated coverage reports in '../var/coverage/reports/*' for each request from tests.
 
-3) Merge all of reports in one in HTML format.
+### Merge all of reports in one in HTML format.
 ```
 $ cd var/coverage
 $ mkdir html
