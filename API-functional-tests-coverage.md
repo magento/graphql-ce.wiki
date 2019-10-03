@@ -3,13 +3,13 @@
 
 ### Create directories for reports and for the rendered output
 Navigate to the folder where magento2 was installed and execute next command:
-```
-$ cd /var/www/html/graphql-ce;
-$ mkdir -p var/coverage/{reports,html}
+```shell
+cd /var/www/html/graphql-ce;
+mkdir -p var/coverage/{reports,html}
 ```
 Optionally give permissions for that folder. Assuming you are using Apache2 on Ubuntu you can do it next way:
-```
-$ source /etc/apache2/envvars \
+```shell
+source /etc/apache2/envvars \
 && chown ${USER}:${APACHE_RUN_USER} var/coverage/{reports,html} \
 && chmod 777 var/coverage/{reports,html}
 ```
@@ -161,3 +161,7 @@ $ wget https://phar.phpunit.de/phpcov.phar
 $ php phpcov.phar merge ./reports --html=./html
 ```
 
+### Look at results
+```shell
+firefox html/index.html &
+```
