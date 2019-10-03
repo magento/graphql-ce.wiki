@@ -157,7 +157,6 @@ php `pwd`/vendor/phpunit/phpunit/phpunit \
 ### Merge all of reports in one in HTML format.
 ```
 $ cd var/coverage
-$ mkdir html
 $ wget https://phar.phpunit.de/phpcov.phar
 $ php phpcov.phar merge ./reports --html=./html
 ```
