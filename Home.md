@@ -2,7 +2,7 @@
 
 Welcome to the Magento 2 GraphQL Community Project! 
 
-Here is our [ZenHub Task Board](https://app.zenhub.com/workspaces/graphql-ce-5ac50492bdeaaf56b9c80e00/boards?milestones=Release%3A%202.3.1%232019-02-01&epics:settings=noEpics&repos=128075669). If not using ZenHub, our backlog is organized as a [list of issues](https://github.com/magento/graphql-ce/projects/1) in GitHub. 
+Here is our backlog organized as [list of issues](https://github.com/magento/graphql-ce/projects/1) in GitHub project. 
 
 GraphQL is a flexible and performant API for building Magento-based custom front-ends, including headless storefronts, PWAs, and mobile apps. To learn more about GraphQL, please visit [graphql.org](https://graphql.org/). To get a head start on the GraphQL implementation in Magento, our DevDocs are [here](https://devdocs.magento.com/guides/v2.3/graphql).
 
