@@ -11,7 +11,7 @@ For details on current status and roadmap, please see [Magento GraphQL Roadmap](
 
 # Contribution
 
-To join the project, attend a weekly meeting or join [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) slack channel (Use http://tinyurl.com/engcom-slack to register)
+To join the project, attend a weekly meeting or join [#graphql](https://magentocommeng.slack.com/messages/C8076E0KS) slack channel (Use http://opensource.magento.com/slack to register)
 
 **Weekly Meetings**: Every Thursday at 16:00 UTC, https://bluejeans.com/7850571097
 
@@ -23,7 +23,7 @@ See [Approach to Implementation](Approach-to-Implementation) for the requirement
 
 # Issues Board
 
-See [Issues Board](https://app.zenhub.com/workspaces/graphql-ce-5ac50492bdeaaf56b9c80e00/boards?milestones=Release%3A%202.3.1%232019-02-01&epics:settings=noEpics&repos=128075669) on ZenHub for the list of issues.
+See [Issues Board](https://github.com/magento/graphql-ce/projects/1) on Backlog project for the list of issues.
 
 Pipelines:
 * **New** - newly created items, which have not been discussed or triaged yet
@@ -35,7 +35,7 @@ Pipelines:
 * **Merging in Progress** - the PR is in being processed by Magento team to be merged to target branch. ❕ The pipeline may also contain items that wait for a related PR in another repository (can be an internal repository and so not visible for community)
 * **Closed** - closed issues
 
-Feel free to add an issue to [the list of issues](https://github.com/magento/graphql-ce/issues) if you know of any. These will be reviewed by the core team to confirm before being taken to work.
+Feel free to add an issue to [the list of issues](https://github.com/magento/graphql-ce/projects/1) if you know of any. These will be reviewed by the core team to confirm before being taken to work.
 
 ## Labels
 
