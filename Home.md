@@ -1,3 +1,5 @@
+# [ARCHIVED] Please use magento/magento2 project
+
 # Overview
 
 Welcome to the Magento 2 GraphQL Community Project! 
